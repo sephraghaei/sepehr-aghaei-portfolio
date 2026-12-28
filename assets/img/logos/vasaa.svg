@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Vasaa">
+  <rect width="64" height="64" rx="16" fill="#4F46E5"/>
+  <path d="M19 21h26a4 4 0 0 1 4 4v13a4 4 0 0 1-4 4H31l-9 7v-7h-3a4 4 0 0 1-4-4V25a4 4 0 0 1 4-4Z" fill="#fff"/>
+  <path d="M25 28h14M25 34h9" stroke="#4F46E5" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

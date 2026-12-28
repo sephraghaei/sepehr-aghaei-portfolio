@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Digifit">
+  <rect width="64" height="64" rx="16" fill="#F2635A"/>
+  <path d="M32 27.5v-3.2a4.2 4.2 0 1 1 4.2 4" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M32 27.5 15.6 40.2c-1.5 1.1-.7 3.3 1.2 3.3h30.4c1.9 0 2.7-2.2 1.2-3.3L32 27.5Z" fill="#fff"/>
+</svg>
